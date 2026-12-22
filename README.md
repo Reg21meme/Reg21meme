@@ -119,24 +119,6 @@ September 2026 – December 2026 | Cambridge, MA
 
 </div>
 
-## Current Focus
-
-```yaml
-current_focus:
-  learning:
-    - Machine Learning (6.3900)
-    - Probability & statistical modeling (STAT 110)
-    - Data Science (CS 1090A)
-  learning:
-    - ML/MLOps pipelines
-    - AWS
-    - Django
-    - Linux
-  open_to:
-    - Software Engineering / ML internships
-    - Research & open source collaboration
-```
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=120&section=footer" />
