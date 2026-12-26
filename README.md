@@ -29,8 +29,6 @@ A C++/Python limit-order-book simulator that models realistic latency, fees, and
 | **Findings** | Execution simulator revealed a 13x gap between ideal and realistic outcomes |
 | **Repository** | [View Source →](https://github.com/Reg21meme/microstructure-lab) |
 
-Bridged the C++ replay engine to Python via Pybind to model fees, latency, and queue behavior, with an ML feature pipeline that processes tens of thousands of time-series vectors for training and validation.
-
 </details>
 
 <details>
@@ -48,8 +46,6 @@ A Connect Four agent trained entirely from self-play using an AlphaZero-style ap
 | **Approach** | MCTS/PUCT search, policy-value training, replay buffering, Elo eval, checkpoint recovery |
 | **Repository** | [View Source →](https://github.com/Reg21meme/ConnectZero) |
 
-Implemented the full AlphaZero loop from scratch — Monte Carlo Tree Search with PUCT, a policy-value network, and self-play data generation — then scaled it with Ray while tracking queue depth and learner utilization through Prometheus and Grafana.
-
 </details>
 
 <details>
@@ -66,8 +62,6 @@ A live transit tracking platform that streams real-time MBTA vehicle positions a
 | **Performance** | Live positions for 80 trains updated every 2 seconds via WebSockets |
 | **Reliability** | 50.5% of predicted arrivals landed within 2 minutes of actual |
 | **Repository** | [View Source →](https://github.com/Reg21meme/transitpulse) |
-
-Built a Node.js WebSocket service streaming live vehicle positions to a Next.js frontend, backed by a Django/PostgreSQL pipeline that ingests millions of position snapshots and evaluates prediction accuracy across tens of thousands of arrivals.
 
 </details>
 
